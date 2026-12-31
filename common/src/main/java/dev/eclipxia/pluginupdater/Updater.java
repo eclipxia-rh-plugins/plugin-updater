@@ -189,7 +189,7 @@ public class Updater {
 			}
 		}
 		
-		final Pattern version = Pattern.compile("(?<![0-9.])" + Pattern.quote(this.minecraftVersion) + "(?![0-9])");
+		final Pattern version = Pattern.compile("(?<![0-9.])" + Pattern.quote(this.minecraftVersion) + "(?!\\.?[0-9])");
 		for(JsonObject a : jars) {
 			if(version.matcher(a.get("name").getAsString()).find()) {
 				return a;
