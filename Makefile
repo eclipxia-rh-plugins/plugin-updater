@@ -1,5 +1,5 @@
 GRADLE   := ./gradlew
-VERSIONS := 1.21.4 1.21.11 26.2
+VERSIONS := 1.21.4 1.21.11 26.2 26.4.1
 
 # Optional: set PLUGINS_DIR to a rusherhack/plugins folder to use `make install`
 PLUGINS_DIR ?=

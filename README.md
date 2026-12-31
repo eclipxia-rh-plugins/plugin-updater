@@ -34,7 +34,7 @@ These are tracked and installed automatically on first run.
 
 ## Supported versions
 
-1.21.4, 1.21.11 and 26.2, one jar each: `plugin-updater-<minecraft version>-<plugin version>.jar`.
+1.21.4, 1.21.11, 26.2 and 26.4.1, one jar each: `plugin-updater-<minecraft version>-<plugin version>.jar`.
 
 ## Project layout
 
